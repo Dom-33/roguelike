@@ -12,3 +12,5 @@ pre-commit
 arcade
 pyglet
 mypy
+# pip-audit: subdependency explicitly fixed
+pillow==12.1.1
